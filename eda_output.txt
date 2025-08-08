@@ -1,0 +1,136 @@
+ * Serving Flask app 'config'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:9876
+ * Running on http://192.168.31.30:9876
+Press CTRL+C to quit
+127.0.0.1 - - [31/Jul/2025 21:13:23] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:30:03] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:30:04] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:31:06] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:31:07] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:31:42] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:31:43] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:31:56] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:32:13] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:32:17] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:36:05] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:36:06] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:36:17] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:36:34] "POST /analizadorarchivos HTTP/1.1" 401 -
+127.0.0.1 - - [31/Jul/2025 21:36:36] "POST /analizadorarchivos HTTP/1.1" 401 -
+127.0.0.1 - - [31/Jul/2025 21:37:02] "POST /analizadorarchivos HTTP/1.1" 401 -
+127.0.0.1 - - [31/Jul/2025 21:37:04] "POST /analizadorarchivos HTTP/1.1" 401 -
+127.0.0.1 - - [31/Jul/2025 21:37:26] "POST /analizadorarchivos HTTP/1.1" 401 -
+127.0.0.1 - - [31/Jul/2025 21:38:05] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:38:28] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:38:39] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:43:09] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:43:10] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:45:36] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:45:46] "POST /analizadorarchivos HTTP/1.1" 400 -
+127.0.0.1 - - [31/Jul/2025 21:46:22] "POST /analizadorarchivos HTTP/1.1" 401 -
+127.0.0.1 - - [31/Jul/2025 21:46:34] "POST /analizadorarchivos HTTP/1.1" 401 -
+
+=== Primeras 10 filas – vista inicial del dataset ===
+
+    asesor             fecha  duracion_min                                   actividad  semana  mes tiempo_de_proceso
+0  Lilibet  15/07/2024 10:00     40.866667   Seguimiento de nominación con Universidad    29.0  7.0          00:40:52
+1  Lilibet  15/07/2024 10:41      9.850000  Revisión y/o distribución bandeja outbound    29.0  7.0          00:09:52
+2  Paulina  15/07/2024 11:26      3.166667  Revisión y/o distribución bandeja outbound    29.0  7.0          00:03:10
+3  Paulina  15/07/2024 11:50      9.366667                   Envío de correo a PIA|PIO    29.0  7.0          00:09:22
+4  Paulina  15/07/2024 11:59      3.866667                Envío de correo a estudiante    29.0  7.0          00:03:52
+5  Paulina  15/07/2024 12:04      1.466667                   Envío de correo a PIA|PIO    29.0  7.0          00:01:28
+6  Paulina  15/07/2024 12:03     12.983333                              Atención Teams    29.0  7.0          00:12:59
+7  Paulina  15/07/2024 12:24      4.016667                                 Atención SN    29.0  7.0          00:04:01
+8  Paulina  15/07/2024 12:29     18.016667   Seguimiento de nominación con Universidad    29.0  7.0          00:18:01
+9   Alicia  15/07/2024 16:17     40.316667  Revisión y/o distribución bandeja outbound    29.0  7.0          00:40:19 
+
+G:\Analisis Archivos\Services\analizer_core.py:102: UserWarning: Parsing dates in %d/%m/%Y %H:%M format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  df[c] = pd.to_datetime(df[c], errors='coerce')
+
+>>> Columnas de fecha: ['fecha']. Índice temporal: 'fecha'.
+
+
+=== Tipos y completitud de datos ===
+
+                             Tipo  Nulos  % nulos
+asesor                     object      0     0.00
+fecha              datetime64[ns]     14     1.12
+duracion_min              float64     47     3.76
+actividad                  object     22     1.76
+semana                    float64     14     1.12
+mes                       float64     14     1.12
+tiempo_de_proceso          object      0     0.00 
+
+
+=== Descriptivas numéricas – count, mean, std, percentiles ===
+
+               count       mean          std        min        25%        50%        75%           max
+duracion_min  1202.0  50.863145  1246.147773  -0.033333   4.016667   8.908333  19.304167  43211.483333
+semana        1235.0  37.559514     3.804840  29.000000  36.000000  39.000000  40.000000     43.000000
+mes           1235.0   9.012955     0.938028   7.000000   9.000000   9.000000  10.000000     10.000000 
+
+
+=== Variables categóricas – diversidad y frecuencia ===
+
+                   Únicos                                   Frecuente  Cuenta
+Var                                                                          
+asesor                  6                                     Paulina     650
+actividad              10  Revisión y/o distribución bandeja outbound     475
+tiempo_de_proceso     879                                    00:00:00      14 
+
+
+=== Correlación Pearson entre numéricas ===
+
+              duracion_min    semana       mes
+duracion_min      1.000000 -0.009965  0.001153
+semana           -0.009965  1.000000  0.952964
+mes               0.001153  0.952964  1.000000 
+
+
+=== Outliers (IQR) ===
+
+              Outliers
+Var                   
+duracion_min        83
+semana              49
+mes                121 
+
+
+=== Distribución y normalidad Shapiro-Wilk ===
+
+                    Min         Q1        Med       Mean         Q3           Max       Skew         Kurt   Cnt   SW_stat       p_valor  Normal
+Var                                                                                                                                            
+duracion_min  -0.033333   4.016667   8.908333  50.863145  19.304167  43211.483333  34.652514  1201.194058  1202  0.012826  3.025437e-61   False
+semana        29.000000  36.000000  39.000000  37.559514  40.000000     43.000000  -0.787218    -0.387977  1235  0.908221  1.250348e-26   False
+mes            7.000000   9.000000   9.000000   9.012955  10.000000     10.000000  -0.739735    -0.297990  1235  0.824581  1.020073e-34   False 
+
+G:\Analisis Archivos\Services\analizer_core.py:168: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  fig1, ax1 = plt.subplots()
+G:\Analisis Archivos\Services\analizer_core.py:79: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  fig, ax = plt.subplots()
+G:\Analisis Archivos\Services\analizer_core.py:79: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  fig, ax = plt.subplots()
+G:\Analisis Archivos\Services\analizer_core.py:79: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  fig, ax = plt.subplots()
+G:\Analisis Archivos\Services\analizer_core.py:79: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  fig, ax = plt.subplots()
+G:\Analisis Archivos\Services\analizer_core.py:178: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  fig2, ax2 = plt.subplots()
+G:\Analisis Archivos\Services\analizer_core.py:190: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  fig4, ax4 = plt.subplots()
+G:\Analisis Archivos\Services\analizer_core.py:200: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  fig5, ax5 = plt.subplots()
+
+=== Fuerza de tendencia y estacionalidad ===
+
+                Valor
+Métrica              
+Tendencia       0.592
+Estacionalidad  0.708 
+
+G:\Analisis Archivos\Services\analizer_core.py:216: UserWarning: Starting a Matplotlib GUI outside of the main thread will likely fail.
+  fig6, ax6 = plt.subplots()
+127.0.0.1 - - [31/Jul/2025 21:47:06] "POST /analizadorarchivos HTTP/1.1" 200 -

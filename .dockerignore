@@ -1,0 +1,32 @@
+# ─── Entornos virtuales ───
+anatec/
+rectec10/
+
+# ─── Artefactos de Python ───
+__pycache__/
+*.pyc
+
+# ─── Datos y resultados ───
+Data/
+plots/
+EDA.PY
+eda_output.txt
+
+# ─── Secrets y configs locales ───
+.env
+
+# ─── Git, CI/CD y metadatos ───
+.git/
+.github/
+sonar-project.properties
+tox.ini
+
+# ─── Tests y ficheros de ejemplo ───
+tests/
+questions/
+
+# ─── Archivos de IDE / SO ───
+*.swp
+*.swo
+.vscode/
+.DS_Store
